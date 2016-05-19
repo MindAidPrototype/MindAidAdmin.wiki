@@ -1,5 +1,3 @@
-Refer
-
 On load xhrRequest /getReferals will return 
 
 ``` javascript
