@@ -1,4 +1,4 @@
-On load xhrRequest /getReferals will return 
+Refer page will send a get request to the /refer endpoint and return:
 
 ``` javascript
 [{
