@@ -1,1 +1,1 @@
-Learn Page
+Here we are going a list a few links, which can be editable by the admin.
