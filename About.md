@@ -2,6 +2,7 @@ Here we are going to display a description about MindAid
 
 The page will have the following format:
 
+```
 {
   title: 'About Page',
   body: [
@@ -11,6 +12,7 @@ The page will have the following format:
     }, ...
   ]
 }
+```
 
 The title will be placed at the top of the page and the body will be mapped in paragraphs down the page
 
