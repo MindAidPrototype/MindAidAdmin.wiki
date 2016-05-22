@@ -55,21 +55,29 @@
   {
     'refer': [
       {
-        'emergency': {
-          'phone': '999',
-          'link': 'dkjflk.com',
-          'advice': 'Go to their nearest Accident and Emergency (A&E)'
-        }
+        'section': 'emergency',
+        'location': 'national',
+        'info': [
+          {
+            'phone': '999',
+            'link': 'dkjflk.com',
+            'advice': 'Go to their nearest Accident and Emergency (A&E)'
+          }
+        ]
       },
       {
-        'nhs': {
+        'section': 'nhs',
+        'location': 'national',
+        'info': {
           'phone': '111',
           'link': 'www.nhsdirect.nhs.uk',
           'advice': 'They can tell you about your local crisis support services, and also offer health advice 24 hours a day, 365 days a year'
         }
       },
       {
-        'in_school': [
+        'section': 'in_school',
+        'location': 'local',
+        'info': [
           {
             'name': 'Mrs Jain',
             'position': 'SENCO',
@@ -80,7 +88,9 @@
         ]
       },
       {
-        'in_community': [
+        'section': 'in_community',
+        'location': 'local',
+        'info': [
           {
             'name': 'Zoe',
             'position': 'Primary Mental Health Worker (PMHW)',
@@ -92,7 +102,9 @@
         ]
       },
       {
-        'self_referral': [
+        'section': 'self_referral',
+        'location': 'local',
+        'info': [
           {
             'service_name': 'Surrey East Young People Walk in Service',
             'description': 'Drop in charity provision for mental health',
