@@ -5,6 +5,7 @@ The listen page will provide advice to teachers on how to speak to a child.
 The data for this page will be editable by the admin and will be stored in a collection named 'listen'.
 
 Data structure for 'listen' collection:
+```
   {
    "listen": [
      "listen non-judgmentally and empathically gather",
@@ -20,3 +21,4 @@ Data structure for 'listen' collection:
     "How are you feeling about it now?"
   ]
 }
+```
