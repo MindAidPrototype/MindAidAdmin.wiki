@@ -5,7 +5,6 @@ about, /about
 learn, /learn
 listen, /listen
 refer, /refer
-remind, /remin
 screen, /screen
 login, /login
 ```
